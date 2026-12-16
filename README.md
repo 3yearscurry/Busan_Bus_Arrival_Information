@@ -1,15 +1,3 @@
-# 서버 정기 점검 안내
-
-안녕하세요. 부산(김해) 버스 도착 정보 시스템입니다.
-
-원활한 서비스 제공을 위해 서버 정기 점검을 실시합니다.
-
-점검 일정 : `2026년 12월 16일 10:00 AM ~ 2026년 12월 16일 20:00 PM`
-
-점검 중에는 서비스 이용을 하실 수 없습니다.
-
-감사합니다.
-
 # 부산(김해) 버스 도착 정보 시스템
 
 [![API 서버 상태](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/3yearscurry/d179f0445e5df8a51b85c45c5caeda35/raw/server-status.json)](https://github.com/3yearscurry/Busan_Bus_Arrival_Information/releases)
