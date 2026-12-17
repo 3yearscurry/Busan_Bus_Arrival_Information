@@ -1,3 +1,13 @@
+# 서버 업그레이드 작업 안내
+
+안녕하세요. **부산(김해) 버스 도착 정보 시스템**입니다.
+더욱 쾌적하고 원활한 서비스 제공을 위해 서버 교체 및 증설 작업을 진행할 예정입니다.
+
+점검 일정 : ‘2026년 12월 17일 18:00 PM ~ 2026년 12월 18일 09:00 AM’
+
+해당 기간 동안에는 서비스 이용을 하실 수 없으니 참고하여 주시기 바랍니다.
+감사합니다.
+
 # 부산(김해) 버스 도착 정보 시스템
 
 [![API 서버 상태](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/3yearscurry/d179f0445e5df8a51b85c45c5caeda35/raw/server-status.json)](https://github.com/3yearscurry/Busan_Bus_Arrival_Information/releases)
