@@ -1,3 +1,23 @@
+# 서버 일시 중단 안내
+
+안녕하세요. **부산(김해) 버스 도착 정보 시스템**입니다.
+
+운영 중인 서버의 장기간 오프라인 전환으로 인해, 아래와 같이 모든 서비스가 일시 중단될 예정입니다.
+
+■ 중단 일시 : **2026년 12월 21일(월) 09:00 AM ~ 별도 재개 공지 시까지**
+
+■ 영향 범위
+- 부산광역시(김해시) 버스 도착 정보 조회 불가
+- 기상 특보 및 알림 등 서버 연동 기능 전체 이용 불가
+- 중단 기간 중 앱을 실행하면 서버 연결 오류 또는 응답 지연이 발생할 수 있습니다.
+  
+
+■ 서비스 재개 및 소식 안내
+
+재개 일정이 확정되거나 서비스가 정상화되는 대로 별도 공지로 다시 안내드리겠습니다.
+
+이용에 불편을 드려 죄송합니다.
+
 # 부산(김해) 버스 도착 정보 시스템
 
 [![API 서버 상태](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/3yearscurry/d179f0445e5df8a51b85c45c5caeda35/raw/server-status.json)](https://github.com/3yearscurry/Busan_Bus_Arrival_Information/releases)
